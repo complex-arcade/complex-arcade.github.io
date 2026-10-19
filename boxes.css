@@ -1,6 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css');
+:root {
+    /* Colors */
+    --primary-color: #2074f3;
+    --secondary-color: #50b9ff;
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --nav-color: #000000;
+    --button-bg: #2074f3;
+    --box-border: #2074f3;
+    --search-border: #2074f3;
+    --particles: #4d8ff3;
+
+    /* Fonts */
+    --main-font: 'Lexend', sans-serif;
+    --secondary-font: 'Lexend', sans-serif;
+    --subtext-font: 'Lexend', sans-serif;
+    --nav-font: 'Lexend', sans-serif;
+}
+
+
+[data-theme="spooky"] {
+    /* Colors */
+    --primary-color: #ff6f00;
+    --secondary-color: #ffffff;
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --nav-color: #000000;
+    --button-bg: #ff6f00;
+    --box-border: #ff6f00;
+    --search-border: #ff6f00;
+    --particles: #f0954f;
+
+    /* Fonts */
+    --main-font: 'Creepster', cursive;
+}
+
+[data-theme="evil"] {
+    /* Colors */
+    --primary-color: #f80505;
+    --secondary-color: #f80505;
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --nav-color: #000000;
+    --button-bg: #f80505;
+    --box-border: #f80505;
+    --search-border: #f80505;
+    --particles: #f33c3c;
+
+    /* Fonts */
+    --main-font: 'Poppins', sans-serif;
+    --secondary-font: 'Poppins', sans-serif;
+    --subtext-font: 'Poppins', sans-serif;
+    --nav-font: 'Poppins', sans-serif;
+}
+
+
 .box-container {
     background-color: #000000;
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     border-radius: 0.5vw;
     padding: 1vw;
     height: auto;
@@ -19,23 +80,23 @@
     font-size: 1.5vw;
     font-weight: bold;
     margin-bottom: 1vw;
-    color: #ffffff;
+    color: var(--text-color);
 }
 
 .box-description {
     font-size: 0.9vw;
-    color: #ffffff;
+    color: var(--text-color);
 }
 
 button {
     background-color: #000000;
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     border-radius: 0.5vw;
     padding: 0vw;
     height: 5vh;
     width: 10vw;
-    color: #ffffff;
-    font-family: 'Lexend', sans-serif;
+    color: var(--text-color);
+    font-family: var(--main-font);
     font-size: 0.9vw;
     margin: 0.3vw;
     transition: transform 0.4s ease;
@@ -45,36 +106,38 @@ button:hover {
     transform: scale(1.08);
 }
 
-.box-container input[type="checkbox"] {
-    -webkit-appearance: none;
-    -moz-appearance: none;
-    appearance: none;
-    width: 0.5vw;
-    height: 0.5vw;
-    background-color: rgb(34, 34, 34); 
-    border: 0.14vw solid #3f91ee; 
-    border-radius: 0.208vw;
-    margin-left: 0.521vw; 
-    vertical-align: middle;
-    transition: transform 0.3s ease, background-color 0.3s ease; 
-}
 
 .entryText1 {
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     border-radius: 0.2vw;
-    background-color: #000000;
-    color: #ffffff;
-    font-family: 'Lexend', sans-serif;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    font-family: var(--main-font);
     font-size: 1vw;
     padding: 0.3vw;
 }
 
 .entryText2 {
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     border-radius: 0.2vw;
-    background-color: #000000;
-    color: #ffffff;
-    font-family: 'Lexend', sans-serif;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    font-family: var(--main-font);
     font-size: 1vw;
     padding: 0.3vw;
+}
+
+.themes {
+    background-color: var(--surface-color);
+    border: 0.15vw solid var(--box-border);
+    border-radius: 0.5vw;
+    padding: 0vw;
+    height: 5vh;
+    width: 10vw;
+    text-align: center;
+    color: var(--text-color);
+    font-family: var(--main-font);
+    font-size: 0.9vw;
+    margin: 0.3vw;
+    transition: transform 0.4s ease;
 }

@@ -1,0 +1,11 @@
+{
+"TOTAL_MEMORY": 268435456,
+"dataUrl": "rolling_sky_trip_v14.data.unityweb",
+"wasmCodeUrl": "rolling_sky_trip_v14.wasm.code.unityweb",
+"wasmFrameworkUrl": "rolling_sky_trip_v14.wasm.framework.unityweb",
+"asmCodeUrl": "rolling_sky_trip_v14.asm.code.unityweb",
+"asmMemoryUrl": "rolling_sky_trip_v14.asm.memory.unityweb",
+"asmFrameworkUrl": "rolling_sky_trip_v14.asm.framework.unityweb",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}

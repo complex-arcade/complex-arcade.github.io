@@ -1,14 +1,78 @@
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&display=swap');
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css');
+
+:root {
+    /* Colors */
+    --primary-color: #2074f3;
+    --secondary-color: #50b9ff;
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --nav-color: #000000;
+    --button-bg: #2074f3;
+    --box-border: #2074f3;
+    --search-border: #2074f3;
+    --particles: #4d8ff3;
+
+    /* Fonts */
+    --main-font: 'Lexend', sans-serif;
+    --secondary-font: 'Lexend', sans-serif;
+    --subtext-font: 'Lexend', sans-serif;
+    --nav-font: 'Lexend', sans-serif;
+}
+
+
+[data-theme="spooky"] {
+    /* Colors */
+    --primary-color: #ff6f00;
+    --secondary-color: #ffffff;
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --nav-color: #000000;
+    --button-bg: #ff6f00;
+    --box-border: #ff6f00;
+    --search-border: #ff6f00;
+    --particles: #f0954f;
+
+    /* Fonts */
+    --main-font: 'Creepster', cursive;
+}
+
+[data-theme="evil"] {
+    /* Colors */
+    --primary-color: #f80505;
+    --secondary-color: #f80505;
+    --background-color: #000000;
+    --text-color: #ffffff;
+    --nav-color: #000000;
+    --button-bg: #f80505;
+    --box-border: #f80505;
+    --search-border: #f80505;
+    --particles: #f33c3c;
+
+    /* Fonts */
+    --main-font: 'Poppins', sans-serif;
+    --secondary-font: 'Poppins', sans-serif;
+    --subtext-font: 'Poppins', sans-serif;
+    --nav-font: 'Poppins', sans-serif;
+}
+
+
+[data-theme]::webkit-scrollbar {
+    width: 0.5vw;
+    height: 0.5vw;
+}
 
 html {
     height: 100%;
 }
 
 body {
-    background-color: #000000;
-    color: #2074f3;
-    font-family: 'Lexend', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--main-font);
     min-height: 100vh;
     margin: 0;
     display: flex;
@@ -29,24 +93,23 @@ a:link,
 a:visited,
 a:active,
 a:hover {
-    color: #ffffff;
+    color: var(--text-color);
     text-decoration: none;
 }
 
 header {
-    background-color: #000000;
     padding: 1vw;
     display: flex;
     justify-content: center;
 }
 
 .nav {
-    background-color: #000000;
+    background-color: var(--nav-color);
     padding: 1vw 2vw;
     width: 60vw;
     height: 6vh;
     display: flex;
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     border-radius: 1vw;
     gap: 1px;
     align-items: center;
@@ -70,8 +133,8 @@ header {
 }
 
 .nav .site-title {
-    color: #ffffff;
-    font-family: 'Lexend', sans-serif;
+    color: var(--text-color);
+    font-family: var(--main-font);
     font-size: 0.9vw;
     margin-left: 0;
     flex: 1;
@@ -79,9 +142,9 @@ header {
 }
 
 .nav .site-title a {
-    color: #ffffff;
+    color: var(--text-color);
     text-decoration: none;
-    font-family: 'Lexend', sans-serif;
+    font-family: var(--main-font);
     font-size: 1.3vw;
     font-weight: 600;
     margin-left: 0;
@@ -102,8 +165,8 @@ header {
 }
 
 .nav ul li a {
-    color: #ffffff;
-    font-family: 'Lexend', sans-serif;
+    color: var(--text-color);
+    font-family: var(--main-font);
     text-decoration: none;
     font-size: 1.1vw;
     font-weight: 600;
@@ -113,7 +176,7 @@ header {
 }
 
 .nav ul li a:hover {
-    color: #2074f3;
+    color: var(--primary-color);
 }
 
 .nav ul li a i {
@@ -127,6 +190,7 @@ header {
     top: 0;
     left: 0;
     z-index: -9999;
+    color: var(--particles);
     pointer-events: none;
     background-color: transparent;
 }
@@ -139,13 +203,13 @@ header {
 
 .content-text h1 {
     font-size: 4vw;
-    color: #ffffff;
+    color: var(--text-color);
 }
 
 .content-text p {
     font-size: 2vw;
-    color: #3981ee;
-    font-family: 'Lexend', sans-serif;
+    color: var(--primary-color);
+    font-family: var(--main-font);
 }
 
 #content-grid {
@@ -181,7 +245,7 @@ header {
 }
 
 #content-card img:hover {
-    border-color: #2074f3;
+    border-color: var(--primary-color);
     transform: scale(1.05);
     filter: brightness(0.8);
 }
@@ -189,7 +253,7 @@ header {
 #library-header1 h1 {
     display: flex;
     justify-content: center;
-    color: #ffffff;
+    color: var(--text-color);
     font-size: 3vw;
     bottom: 100vw;
 }
@@ -197,7 +261,7 @@ header {
 #library-header2 h2 {
     display: flex;
     justify-content: center;
-    color: #2590d8;
+    color: var(--primary-color);
     font-size: 1.7vw;
     margin-top: 1.5vw;
     gap: 0.5vw;
@@ -240,7 +304,7 @@ header {
     height: 12vw;
     width: 100%;
     display: block;
-    border-radius: 0.5vw;
+    border-radius: 0.4vw;
     user-select: none;
     box-sizing: border-box;
     border: 0.15vw solid transparent;
@@ -248,8 +312,7 @@ header {
 }
 
 .library-card img:hover {
-    border-color: #2074f3;
-    transform: scale(1.05);
+    transform: scale(1.10);
     filter: brightness(50%);
 }
 
@@ -283,7 +346,7 @@ header {
 }
 
 .container {
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     border-radius: 0.5vw;
     position: absolute;
     display: flex;
@@ -316,13 +379,13 @@ header {
 
 
 .search-bar {
-    background-color: #000000;
-    border: 0.15vw solid #2074f3;
-    color: #ffffff;
+    background-color: var(--surface-color);
+    border: 0.15vw solid var(--search-border);
+    color: var(--text-color);
     border-radius: 0.5vw;
     font-size: 1.3vw;
     width: 30%;
-    font-family: 'Lexend', sans-serif;
+    font-family: var(--main-font);
     display: flex;
     z-index: 1;
     align-items: center;
@@ -334,13 +397,13 @@ header {
     background-color: transparent;
     border: none;
     outline: none;
-    color: #ffffff;
+    color: var(--text-color);
     font-size: 1.2vw;
-    font-family: 'Lexend', sans-serif;
+    font-family: var(--main-font);
 }
 
 .search-bar::placeholder {
-    color: #ffffff;
+    color: var(--text-color);
     font-size: 1.5vw;
     font-family: 'Lexend', sans-serif;
 }
@@ -356,8 +419,8 @@ header {
 }
 
 .title {
-    color: #ffffff;
-    font-family: 'Lexend', sans-serif;
+    color: var(--text-color);
+    font-family: var(--main-font);
     font-size: 1vw;
     font-weight: 600;
     position: absolute;
@@ -393,9 +456,9 @@ header {
 }
 
 .button-bar button {
-    background-color: #000000;
+    background-color: var(--surface-color);
     border: none;
-    color: #fff;
+    color: var(--text-color);
     font-size: 1.3vw;
     cursor: pointer;
     margin: 0.8vw;
@@ -412,12 +475,12 @@ header {
 .button-bar button:hover {
     transform: scale(1.3);
     transition: transform .2s;
-    color: #ffffff;
+    color: var(--primary-color);
 }
 
 .description {
-    background-color: #000000;
-    color: #ffffff;
+    background-color: var(--surface-color);
+    color: var(--text-color);
     padding: 1vw;
     border-radius: 0.75vw;
     margin-top: 5vw;
@@ -432,7 +495,7 @@ header {
     align-items: center;
     position: absolute;
     top: 92%;
-    outline: 0.25vw solid #2074f3;
+    outline: 0.25vw solid var(--box-border);
 }
 
 
@@ -462,8 +525,8 @@ header {
     width: 8.5vw;
     height: 55.7vh;
     background-color: #ffffff04;
-    color: #ffffff;
-    outline: 0.25vw solid #ffffff;
+    color: var(--text-color);
+    outline: 0.25vw solid var(--box-border);
     text-align: center;
     border-radius: 1vw;
     z-index: -1000;
@@ -478,8 +541,8 @@ header {
     width: 8.5vw;
     height: 55.7vh;
     background-color: #ffffff04;
-    color: #ffffff;
-    outline: 0.25vw solid #ffffff;
+    color: var(--text-color);
+    outline: 0.25vw solid var(--box-border);
     text-align: center;
     border-radius: 1vw;
     z-index: -1000;
@@ -510,7 +573,7 @@ header {
 
 .popup-box {
     background-color: #000000;
-    border: 0.15vw solid #2074f3;
+    border: 0.15vw solid var(--box-border);
     transition: opacity 0.4s ease, transform 0.4s ease;
     opacity: 0;
     transform: translateY(20px);
@@ -529,35 +592,34 @@ header {
 
 .popup-box h2 {
     margin-top: 0;
-    color: #ffffff;
+    color: var(--text-color);
     font-size: 2vw;
 }
 
 .popup-box p {
     font-size: 1vw;
-    color: #ffffff;
+    color: var(--text-color);
 }
 
 .close-x {
     position: absolute;
-    top: 1vw;
-    right: 1vw;
+    top: 0.5vw;
+    right: 0.4vw;
     border-radius: 0.2vw;
     font-size: 1vw;
     background: none;
-    background-color: #2590d8;
+    background-color: var(--button-bg);
     border: none;
-    color: rgb(0, 0, 0);
+    color: var(--text-color);
     cursor: pointer;
 }
 
 .close-x:hover {
-    color: #000000;
+    color: var(--primary-color);
 }
 
 .site-footer {
-    background-color: #000000;
-    color: #ffffff;
+    color: var(--text-color);
     font-size: 1vw;
     display: flex;
     justify-content: space-between;
@@ -632,11 +694,11 @@ header {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: #000000;
+    background: var(--surface-color);
     z-index: 9999;
     display: flex;
     align-items: center;
-    color: #ffffff;
+    color: var(--text-color);
     justify-content: center;
     flex-direction: column;
     font-size: 1.6vw;
@@ -653,4 +715,29 @@ header {
 @keyframes spin {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
+}
+
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -9999;
+    color: var(--particles-color);
+}
+
+.themes {
+    background-color: var(--surface-color);
+    border: 0.15vw solid var(--box-border);
+    border-radius: 0.5vw;
+    padding: 0vw;
+    height: 5vh;
+    width: 10vw;
+    text-align: center;
+    color: var(--text-color);
+    font-family: var(--main-font);
+    font-size: 0.9vw;
+    margin: 0.3vw;
+    transition: transform 0.4s ease;
 }

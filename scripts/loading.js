@@ -1,3 +1,36 @@
+(() => {
+  const storageKey = 'siteTheme';
+  const availableThemes = ['default', 'spooky', 'evil'];
+  let selectedTheme = 'default';
+
+  try {
+    const savedTheme = localStorage.getItem(storageKey);
+    if (availableThemes.includes(savedTheme)) selectedTheme = savedTheme;
+  } catch {}
+
+  document.documentElement.dataset.theme = selectedTheme;
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const themeSelector = document.querySelector('.themes');
+    if (!themeSelector) return;
+
+    themeSelector.value = selectedTheme;
+    themeSelector.addEventListener('change', () => {
+      const theme = themeSelector.value;
+      if (!availableThemes.includes(theme)) return;
+
+      selectedTheme = theme;
+      document.documentElement.dataset.theme = theme;
+
+      try {
+        localStorage.setItem(storageKey, theme);
+      } catch {}
+
+      window.dispatchEvent(new Event('themechange'));
+    });
+  });
+})();
+
 function createLoader() {
   if (document.getElementById('loader')) return;
 
@@ -23,8 +56,8 @@ function createLoader() {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: #62a1ff;
-    font-family: Lexend, sans-serif;
+    color: var(--primary-color);
+    font-family: var(--main-font);
     font-size: 24px;
     z-index: 9999;
     transition: opacity 0.5s ease;

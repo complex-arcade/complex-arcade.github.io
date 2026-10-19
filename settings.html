@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="">
     <head>
         <script src="/scripts/loading.js"></script>
         <script src="/scripts/cloak.js"></script>
@@ -33,7 +33,7 @@
         </div>
         </header>
         <main>
-            <h1 style="text-align: center; color: #2590d8; font-size: 3vw;">Settings</h1>
+            <h1 style="text-align: center; color: var(--text-color); font-size: 3vw;">Settings</h1>
             
             <div class="box-container">
                 <link rel="stylesheet" href="/boxes.css">
@@ -64,6 +64,19 @@
                     </div>
                     <button onclick="disableParticles()">Disable</button>
                     <button onclick="enableParticles()">Enable</button>
+            </div>
+
+             <div class="box-container">
+                <link rel="stylesheet" href="/boxes.css">
+                <div class="box-title">Themes</div>
+                <div class="box-description">
+                    <p>Change the theme of the site.</p>
+                    </div>
+                <select class="themes" aria-label="Choose a theme">
+                    <option value="default">Default</option>
+                    <option value="spooky">Halloween</option>
+                     <option value="evil">Evil</option>
+                </select>
             </div>
         </main>
                 <footer class="site-footer">
